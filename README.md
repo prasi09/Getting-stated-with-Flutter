@@ -1,6 +1,6 @@
 # application_1
 
-This is my first flutter application.
+This is my first flutter application I made when I was learning Flutter from the course Flutter Masterclass, Udemy.
 
 ## Getting Started
 
